@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    flex-direction: row !important;
+  }
+  
+  .sidebar {
+    width: 320px !important;
+    position: sticky !important;
+    top: 32px !important;
+    align-self: flex-start !important;
+  }
+}
