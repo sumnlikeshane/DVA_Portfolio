@@ -376,7 +376,13 @@ function App() {
             </div>
 
             {/* Project Card */}
-            <div style={styles.projectCard}>
+            <a
+              href="https://github.com/mansingh-04/SectionB_G-17_ChocolateSalesDataset"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}
+            >
+            <div style={{ ...styles.projectCard, cursor: 'pointer' }}>
               {/* Card Header */}
               <div style={styles.projectCardHeader}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -429,6 +435,7 @@ function App() {
                 <button style={{ ...styles.button, ...styles.buttonSecondary }}>View Code</button>
               </div>
             </div>
+            </a>
           </main>
         </div>
       </div>
